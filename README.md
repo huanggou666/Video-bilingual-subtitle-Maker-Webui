@@ -4,6 +4,7 @@
 > **One-click / One-sentence:** Translate any video into a **bilingual-subtitled video + subtitle files + a clean transcript**. 
 
 ---
+<img width="1882" height="942" alt="Snipaste_2026-06-12_23-08-19" src="https://github.com/user-attachments/assets/acfb8b43-b4d8-4901-bbc2-1bc901963096" />
 
 ## 📖 目录 | Table of Contents
 - [中文说明](#-中文说明)
@@ -34,7 +35,8 @@
   - **竖屏自适应**：竖屏视频（如 9:16 抖音/短视频）自动匹配**中文 `11` / 英文 `7` (`{\fs7}`)** 字号，确保窄屏下不溢出不折行。
 - **🛡️ 纯本地 / 混合云，安全且免费**
   - **Whisper 离线转写**：使用 `faster-whisper` (Windows/Linux) 或 `mlx-whisper` (macOS 苹果芯片 GPU 加速) 进行本地高质量转写，零 API 费用。
-  - **翻译大模型支持**：支持本地 **Ollama** 模型（如 Llama 3.2、Qwen 2.5 等）或云端 [SiliconFlow (硅基流动)](https://cloud.siliconflow.cn/i/GpGhJbTG) / [AtlasCloud](https://www.atlascloud.ai?ref=VXHJP6) 极速 API 翻译。
+  - **翻译大模型支持**：支持本地 **Ollama** 模型（如 Qwen3.6、Gemma 4<img width="1882" height="942" alt="Snipaste_2026-06-12_23-08-19" src="https://github.com/user-attachments/assets/d3938670-cf68-4054-8280-c6558977a057" />
+ 等）或云端 [SiliconFlow (硅基流动)](https://cloud.siliconflow.cn/i/GpGhJbTG) / [AtlasCloud](https://www.atlascloud.ai?ref=VXHJP6) 极速 API 翻译。
 - **📝 专业级字幕处理规范**
   - 自动过滤标点符号，智能合并或按语义断句（每行控制在 12 字内），术语保留英文。
   - **中文始终置顶 (Large Primary Font)**，外语在下 (Small Secondary Font)，主次分明，观感极佳。

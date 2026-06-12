@@ -34,7 +34,7 @@
   - **竖屏自适应**：竖屏视频（如 9:16 抖音/短视频）自动匹配**中文 `11` / 英文 `7` (`{\fs7}`)** 字号，确保窄屏下不溢出不折行。
 - **🛡️ 纯本地 / 混合云，安全且免费**
   - **Whisper 离线转写**：使用 `faster-whisper` (Windows/Linux) 或 `mlx-whisper` (macOS 苹果芯片 GPU 加速) 进行本地高质量转写，零 API 费用。
-  - **翻译大模型支持**：支持本地 **Ollama** 模型（如 Llama 3.2、Qwen 2.5 等）或云端 **SiliconFlow (硅基流动)** / **AtlasCloud** 极速 API 翻译。
+  - **翻译大模型支持**：支持本地 **Ollama** 模型（如 Llama 3.2、Qwen 2.5 等）或云端 [SiliconFlow (硅基流动)](https://cloud.siliconflow.cn/i/GpGhJbTG) / [AtlasCloud](https://www.atlascloud.ai?ref=VXHJP6) 极速 API 翻译。
 - **📝 专业级字幕处理规范**
   - 自动过滤标点符号，智能合并或按语义断句（每行控制在 12 字内），术语保留英文。
   - **中文始终置顶 (Large Primary Font)**，外语在下 (Small Secondary Font)，主次分明，观感极佳。
@@ -147,7 +147,7 @@ bash install.sh
   - **Vertical Video (Portrait)**: Fits **Chinese `11` / English `7` (`{\fs7}`)** font sizes. It dynamically resizes font parameters on mobile formats to prevent line wrapping or overflow.
 - **🛡️ 100% Local / Mixed-Cloud Pipeline**
   - **Offline Whisper ASR**: Powered by local `faster-whisper` (Windows/Linux) or `mlx-whisper` (macOS Apple Silicon GPU acceleration) for zero-cost transcribing.
-  - **Translation Engines**: Choose between local **Ollama** models or lightning-fast cloud APIs like **SiliconFlow** and **AtlasCloud**.
+  - **Translation Engines**: Choose between local **Ollama** models or lightning-fast cloud APIs like [SiliconFlow](https://cloud.siliconflow.cn/i/GpGhJbTG) and [AtlasCloud](https://www.atlascloud.ai?ref=VXHJP6).
 - **📝 High-Quality Translation Layout**
   - Removes unnecessary punctuation, aligns pauses, and ensures **Chinese is always on top (Large primary font)** while foreign text is on bottom (Small secondary font).
 
@@ -196,6 +196,19 @@ bash install.sh
 * **Subtitle Fonts**: Standard default is set to `PingFang SC` (ideal for macOS). 
 * **Windows Native users**: Please swap the font style output to `Microsoft YaHei` in [bilingual_ass.py](skills/xiaohu-subtitle-polish/scripts/bilingual_ass.py) to avoid rendering issues (squares).
 * **Linux users**: Use `Noto Sans CJK`.
+
+---
+
+## 🙏 致谢 | Acknowledgements
+
+本项目的开发参考并借鉴了以下优秀的开源项目：
+The development of this project referenced and drew inspiration from the following outstanding open-source projects:
+
+- [xiaohu-video-translate](https://github.com/xiaohuailabs/xiaohu-video-translate) (MIT License) - 提供全流程视频转写与翻译参考。
+- [pycaps](https://github.com/francozanardi/pycaps) (MIT License) - 提供出色的字幕渲染与管道处理。
+
+非常感谢这些开源作者的贡献！
+Special thanks to these open-source contributors!
 
 ---
 
